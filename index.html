@@ -49,6 +49,7 @@
     h3 {
       font-size: 17px;
       margin: 10px 0 4px 0;
+      animation: letter 2s infinite alternate;
     }
     p, li {
       line-height: 1.4;
@@ -65,13 +66,29 @@
       padding: 8px 14px;
       background: gold;
       color: black;
-      text-decoration: none;
-      border: 2px solid #b8860b;
+      border: 2px solid orange;
+    }
+    @keyframes letter {
+        0% {
+            color : red;
+        }
+        25%{
+            color: orange;
+        }
+        50% {
+            color: yellow;
+        }
+        75% {
+            color: green
+        }
+        100% {
+            color: purple;
+        }
     }
     .dropcap::first-letter {
       font-size: 38px;
       font-weight: bold;
-      color: #b8860b;
+      color: orange;
       float: left;
       line-height: 0.9;
       margin-right: 8px;
